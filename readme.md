@@ -62,7 +62,9 @@ File: config/env.js
     npm install
 
 ## 2. Install Playwright
-
+    
+    npm install @playwright/test
+    
     npx playwright install
 
 ------------------------------------------------------------------------
@@ -73,9 +75,12 @@ Run all tests:
 
     npx playwright test
 
-Run specific tests:
+Run specific Pets test:
 
     npx playwright test tests/pets.spec.js
+    
+Run specific Orders test:
+    
     npx playwright test tests/orders.spec.js
 
 Run with 1 worker (sequential):
